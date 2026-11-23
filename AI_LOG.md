@@ -14,3 +14,5 @@ In this explanation I was also tipped to add html to the "lint-staged" code, as 
 Had some issues with installing husky after using "npx mrm lint-staged", and Gemini reminded that I can directly install the dependencies using "npm install -D husky lint-staged", which fixed the problem.
 
 Got a warning about LF would be replaced by CRLF the next time Git touches package.json, and asked what this means. Learned that it changes it because my OS is Windows. I learned that it _could_ cause trouble with .husky/pre-commit and .prettierrc.
+
+As I have never added stuff to .gitignore before, I asked Gemini if my file looked good, and I had added it correctly. Was reminded that I need to use "git add . " to save them.
